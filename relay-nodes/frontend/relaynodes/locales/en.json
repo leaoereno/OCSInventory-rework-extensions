@@ -1,0 +1,23 @@
+{
+    "relaynodes": {
+        "title": "OCS Relays",
+        "name": "Name",
+        "site": "Site",
+        "external_ip": "External IP",
+        "internal_ip": "Internal IP",
+        "version": "Version",
+        "status": "Status",
+        "status_healthy": "Healthy",
+        "status_degraded": "Degraded",
+        "status_down": "Down",
+        "active_connections": "Active connections",
+        "enabled": "Enabled",
+        "last_heartbeat": "Last heartbeat",
+        "never": "Never",
+        "edit_node": "Edit relay",
+        "allowed_source_subnets": "Allowed source subnets",
+        "allowed_source_subnets_hint": "CIDR(s) the relay accepts connections from. Leave empty to rely on the firewall alone.",
+        "add_subnet": "Add subnet",
+        "remove_subnet": "Remove subnet"
+    }
+}

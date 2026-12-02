@@ -1,0 +1,23 @@
+{
+    "relaynodes": {
+        "title": "Relais OCS",
+        "name": "Nom",
+        "site": "Site",
+        "external_ip": "IP externe",
+        "internal_ip": "IP interne",
+        "version": "Version",
+        "status": "Statut",
+        "status_healthy": "Sain",
+        "status_degraded": "Dégradé",
+        "status_down": "Hors service",
+        "active_connections": "Connexions actives",
+        "enabled": "Activé",
+        "last_heartbeat": "Dernier battement",
+        "never": "Jamais",
+        "edit_node": "Modifier le relais",
+        "allowed_source_subnets": "Sous-réseaux sources autorisés",
+        "allowed_source_subnets_hint": "CIDR(s) depuis lesquels le relais accepte des connexions. Laissez vide pour s'appuyer uniquement sur le pare-feu.",
+        "add_subnet": "Ajouter un sous-réseau",
+        "remove_subnet": "Supprimer le sous-réseau"
+    }
+}
