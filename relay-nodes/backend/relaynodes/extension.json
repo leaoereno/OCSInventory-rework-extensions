@@ -1,0 +1,7 @@
+{
+    "name": "OCS Relay Nodes",
+    "version": "0.1.0",
+    "author": "Rafael Leão Ereno",
+    "description": "Registration, heartbeat and remote enable/disable for OCS Relay instances bridging an isolated subnet to this backend.",
+    "django_app": "relaynodes"
+}

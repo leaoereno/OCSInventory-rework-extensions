@@ -1,0 +1,4 @@
+{
+    "heartbeat_degraded_after_missed": 1,
+    "heartbeat_down_after_missed": 3
+}
